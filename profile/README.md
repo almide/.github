@@ -1,5 +1,5 @@
 <h3 align="center">Almide</h3>
-<p align="center">The language LLMs can write most accurately.</p>
+<p align="center">A language to bring peace of mind to a time when AI writes the code.</p>
 
 ---
 
